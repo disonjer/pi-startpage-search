@@ -1,0 +1,48 @@
+{
+  "name": "pi-startpage-search",
+  "version": "0.1.0",
+  "description": "Startpage search tool for pi: Google-index results, no API key, no account, ~1 hop per query",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "search",
+    "web-search",
+    "startpage",
+    "google"
+  ],
+  "license": "MIT",
+  "author": "disonjer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/disonjer/pi-startpage-search.git"
+  },
+  "homepage": "https://github.com/disonjer/pi-startpage-search#readme",
+  "bugs": {
+    "url": "https://github.com/disonjer/pi-startpage-search/issues"
+  },
+  "type": "module",
+  "files": [
+    "extensions",
+    "lib",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/startpage-search.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
