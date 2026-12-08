@@ -48,14 +48,17 @@ Measured 2026-12-08 (DEC-IX, EU):
 Two lines per hit, nothing else — no headers, no labels, no HTML, no JSON:
 
 ```
-1. Hotkeys - Omarchy Manual — https://omarchy.org/manual/hotkeys
-   You can use Super + Ctrl + E to show a complete emoji picker that types your pick straight into the app you're in...
+1. Documentation: 19: VACUUM - PostgreSQL — https://www.postgresql.org/docs/current/sql-vacuum.html
+   VACUUM reclaims storage occupied by dead tuples. In normal PostgreSQL operation, tuples that are deleted or obsoleted by an update...
+2. How to efficiently vacuum analyze tables in Postgres - Stack Overflow — https://stackoverflow.com/questions/37261697/...
+   " Vacuum Analyze " is a manual cleanup operation and it is usually done once a week or month...
 ```
 
 * snippets clipped to 170 chars on a word boundary, `…` appended;
 * date prefixes stripped (`17 May 2026 ...`, `3 days ago...`, `Just now`);
 * HTML tags, entities and `zero-width` junk removed;
 * URLs normalized (`utm_*`, `fbclid`, `gclid`, `msclkid`, `ref` dropped), deduped, max 3 per domain;
+* works for any query — the sample above is just a representative technical result set;
 * news returns publisher and relative date instead of a snippet, and unwraps Startpage's `redirectURL=` click tracker.
 
 8 web results ≈ **1881 bytes (~470 tokens)**. 8 news results ≈ **1022 bytes (~256 tokens)**. That is ~45% less than the same data with labels and full snippets.

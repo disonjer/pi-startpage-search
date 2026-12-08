@@ -1,6 +1,6 @@
 {
   "name": "pi-startpage-search",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Startpage search tool for pi: Google-index results, no API key, no account, ~1 hop per query",
   "keywords": [
     "pi-package",

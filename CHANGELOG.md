@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] - 2026-12-08
+
+- README: replaced the example output with a neutral technical result set.
+
 ## [0.1.0] - 2026-12-08
 
 Initial release.
